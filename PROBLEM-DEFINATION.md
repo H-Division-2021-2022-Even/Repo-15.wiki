@@ -1,6 +1,6 @@
 |Sr. no.|Questions|Answers|Objective|Function|Constraint|
 |-------|---------|-------|---------|--------|----------|
-|1| what type of machine you want?|we want education machine|Yes|-|-|
+|1| what type of machine you want?|we want educational machine|Yes|-|-|
 |2|What kind of education machine do you need?|	Which teaches maths|Yes|-|-|
 |3|What should be the model dimensions?|It's  Length=260mm Width=365mm|-|-|yes|
 |4| What should be the model budget?|4000 rs|-|-|yes|
@@ -19,3 +19,53 @@
 |17|should it display given data ?	|yes|-|-|yes|
 |18|should the model have protective gears?|	depends on the budget|Yes|-|-|
 |19|Durability of the model|	8 months|-|-|yes|
+
+
+
+
+OBJECTIVE
+------------------------------------------------------------
+* we want educational machine.
+* Which teaches maths
+* should have battery
+* should teach calculations using trignometry
+* model should be asthetic
+* should be delivered at a given address
+* it should be user friendly
+* brightness adjustable
+
+
+PROBLEM DEFINATION(VERSION 1)
+-------------------------------------------------------------
+An educational machine which teaches math that is portable. It should be able to teach a child calculations using trignometry and be user friendly.
+the product should have battery ,be asthetic and delivered at a given address.
+
+
+FUNCTIONS
+--------------------------------------------------------------
+* portable
+* deliver product at given address
+* display the data
+* he/she should develop or have knowledge about that topic
+
+PROBLEM DEFINATION(VERSION 2)
+-------------------------------------------------------------
+An educational machine which teaches math that is portable. It should be able to teach a child calculations using trignometry and be user friendly.
+the product should have battery ,be asthetic and delivered at a given address. The product should be portable which should improve the skill of a child and increase the knowledge about that topic. It must display the data and product should be delivered at given address.
+
+CONSTRAINTS
+-------------------------------------------------------------
+* It should have dimensions Length=260mm Width=365mm  
+* model budget should not cross 4000rs
+* battery backup of 8-10 hrs
+* its weight should not cross more than 4kg
+* age target for the model is 13-16 yrs
+* colour of the model should be black
+* should have durability of 8 months
+
+
+PROBLEM DEFINATION(VERSION 3)
+-------------------------------------------------------------
+An educational machine which teaches math that is portable. It should be able to teach a child calculations using trignometry and be user friendly.
+the product should have battery ,be asthetic and delivered at a given address. The product should be portable which should improve the skill of a child and increase the knowledge about that topic. It must display the data and product should be delivered at given address. the dimensions of the product should be Length=260mm Width=365mm and the should be made under the cost of 4000Rs.it should have a battery backup of 8-10 hrs and weight of the model should not cross 4kg. The product should be in black color apt for the age group 13-16 yrs with the durability of 8 months.
+
