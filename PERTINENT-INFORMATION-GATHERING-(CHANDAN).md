@@ -1,6 +1,6 @@
 NEED STATEMENT
 
-In a school a model is needed for students to learn about distance and volume calculations.
+In a school, A working model is needed for students to learn about distance and volume calculations.
 
 INTRODUCTION
 
