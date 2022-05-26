@@ -1,5 +1,4 @@
 8.1 QUESTIONARY AND SURVEY
-
 -----------------------------------------------------------------
 |Sr. no.|Questions|Answers|Objective|Function|Constraint|
 |-------|---------|-------|---------|--------|----------|
@@ -27,7 +26,6 @@
 
 
 8.2 IDENTIFYING THE OBJECTIVES
-
 -------------------------------------------------------------------------
 
 * we want educational machine.
