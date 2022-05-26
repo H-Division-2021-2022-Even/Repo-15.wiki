@@ -1,7 +1,7 @@
 NEED STATEMENT
 
 
-In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
+In an special school for mentally disabled ,there is a need for a machine that can draw different shapes or patterns.
 
 INTRODUCTION
 
