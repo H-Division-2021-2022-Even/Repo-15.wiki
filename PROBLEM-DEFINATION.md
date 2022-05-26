@@ -46,7 +46,7 @@ An educational machine which teaches math that is portable. It should be able to
 the product should have battery ,be asthetic and delivered at a given address.
 
 
-3.3 FUNCTIONS
+8.3 FUNCTIONS
 ------------------------------------------------------------
 
 * portable
@@ -58,7 +58,7 @@ the product should have battery ,be asthetic and delivered at a given address.
 -------------------------------------------------------------
 An educational machine which teaches math that is portable. It should be able to teach a child calculating arc length and area of sector and be user friendly.The product should have battery ,be asthetic and delivered at a given address. The product should be portable which should improve the skill of a child and increase the knowledge about that topic. It must display the data and product should be delivered at given address.
 
-3.4 CONSTRAINTS
+8.4 CONSTRAINTS
 ---------------------------------------------------------------
 
 * It should have dimensions Length=260mm Width=365mm  
