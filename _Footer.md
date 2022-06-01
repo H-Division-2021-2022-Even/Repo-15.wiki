@@ -1,0 +1,1 @@
+![](https://th.bing.com/th/id/R.a9ebdb54bfe67db39b5d6ab457215e7c?rik=siZ8B0qNNEbxpw&riu=http%3a%2f%2fwww.emsisd.com%2fcms%2flib%2fTX21000533%2fCentricity%2fDomain%2f4386%2fMath_Beliefs_Pyramid.png&ehk=%2bBW0Jv5xeY5%2f9YZnjtu3a%2fCJkORAg2La3fha0TF4YdM%3d&risl=&pid=ImgRaw&r=0&sres=1&sresct=1)
